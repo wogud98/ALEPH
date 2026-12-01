@@ -108,3 +108,4 @@
 {"at":"2026-11-29T08:49:12.695Z","outcome":"success","action":"insert","record_date":"2026-11-29","value":1335.523444,"source_time":"2026-11-29T00:02:31.000Z","http_status":200}
 {"at":"2026-11-29T21:20:20.744Z","outcome":"success","action":"skip_same_source","record_date":"2026-11-30","source_time":"2026-11-29T00:02:31.000Z","http_status":200}
 {"at":"2026-11-30T09:54:19.499Z","outcome":"success","action":"insert","record_date":"2026-11-30","value":1334.281525,"source_time":"2026-11-30T00:02:32.000Z","http_status":200}
+{"at":"2026-12-01T03:55:58.786Z","outcome":"success","action":"insert","record_date":"2026-12-01","value":1327.602215,"source_time":"2026-12-01T00:02:31.000Z","http_status":200}
