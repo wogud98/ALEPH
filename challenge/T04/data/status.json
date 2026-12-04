@@ -3,14 +3,14 @@
     "freshness": "fresh",
     "error_code": "none"
   },
-  "last_success_at": "2026-12-03T15:55:18.110Z",
+  "last_success_at": "2026-12-04T02:01:08.890Z",
   "last_success_record_id": "usd-krw-2026-12-04",
   "last_run": {
-    "at": "2026-12-03T15:55:18.110Z",
+    "at": "2026-12-04T02:01:08.890Z",
     "outcome": "success",
     "error_code": "none",
     "http_status": 200,
     "retry_after_seconds": null,
-    "message": "일별 기록 추가"
+    "message": "일별 기록 갱신"
   }
 }
