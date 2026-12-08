@@ -3,10 +3,10 @@
     "freshness": "fresh",
     "error_code": "none"
   },
-  "last_success_at": "2026-12-07T09:52:33.366Z",
-  "last_success_record_id": "usd-krw-2026-12-07",
+  "last_success_at": "2026-12-08T03:00:13.855Z",
+  "last_success_record_id": "usd-krw-2026-12-08",
   "last_run": {
-    "at": "2026-12-07T09:52:33.366Z",
+    "at": "2026-12-08T03:00:13.855Z",
     "outcome": "success",
     "error_code": "none",
     "http_status": 200,
