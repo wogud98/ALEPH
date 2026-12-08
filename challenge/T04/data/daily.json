@@ -1186,7 +1186,7 @@
     "normalized_value": 1312.794286,
     "unit": "KRW/USD",
     "first_fetched_at": "2026-12-08T03:00:13.855Z",
-    "last_fetched_at": "2026-12-08T03:00:13.855Z",
+    "last_fetched_at": "2026-12-08T11:53:16.153Z",
     "reading": {
       "signal_id": "usd-krw",
       "normalized_value": 1312.794286,
@@ -1194,7 +1194,7 @@
       "source_name": "ExchangeRate-API (Open Access)",
       "source_url": "https://open.er-api.com/v6/latest/USD",
       "source_time": "2026-12-08T00:02:31.000Z",
-      "fetched_at": "2026-12-08T03:00:13.855Z",
+      "fetched_at": "2026-12-08T11:53:16.153Z",
       "record_timezone": "Asia/Seoul",
       "record_date": "2026-12-08"
     }

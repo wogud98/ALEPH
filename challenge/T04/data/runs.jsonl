@@ -121,3 +121,4 @@
 {"at":"2026-12-06T21:20:08.937Z","outcome":"success","action":"skip_same_source","record_date":"2026-12-07","source_time":"2026-12-06T00:02:31.000Z","http_status":200}
 {"at":"2026-12-07T09:52:33.366Z","outcome":"success","action":"insert","record_date":"2026-12-07","value":1317.635207,"source_time":"2026-12-07T00:02:31.000Z","http_status":200}
 {"at":"2026-12-08T03:00:13.855Z","outcome":"success","action":"insert","record_date":"2026-12-08","value":1312.794286,"source_time":"2026-12-08T00:02:31.000Z","http_status":200}
+{"at":"2026-12-08T11:53:16.153Z","outcome":"success","action":"update","record_date":"2026-12-08","value":1312.794286,"source_time":"2026-12-08T00:02:31.000Z","http_status":200}
