@@ -1218,5 +1218,25 @@
       "record_timezone": "Asia/Seoul",
       "record_date": "2026-12-09"
     }
+  },
+  {
+    "record_id": "usd-krw-2026-12-10",
+    "signal_id": "usd-krw",
+    "record_date": "2026-12-10",
+    "normalized_value": 1319.26408,
+    "unit": "KRW/USD",
+    "first_fetched_at": "2026-12-10T04:15:16.905Z",
+    "last_fetched_at": "2026-12-10T04:15:16.905Z",
+    "reading": {
+      "signal_id": "usd-krw",
+      "normalized_value": 1319.26408,
+      "unit": "KRW/USD",
+      "source_name": "ExchangeRate-API (Open Access)",
+      "source_url": "https://open.er-api.com/v6/latest/USD",
+      "source_time": "2026-12-10T00:02:32.000Z",
+      "fetched_at": "2026-12-10T04:15:16.905Z",
+      "record_timezone": "Asia/Seoul",
+      "record_date": "2026-12-10"
+    }
   }
 ]
