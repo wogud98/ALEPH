@@ -131,3 +131,4 @@
 {"at":"2026-12-12T06:35:14.096Z","outcome":"success","action":"insert","record_date":"2026-12-12","value":1325.486882,"source_time":"2026-12-12T00:02:32.000Z","http_status":200}
 {"at":"2026-12-12T15:37:46.507Z","outcome":"success","action":"skip_same_source","record_date":"2026-12-13","source_time":"2026-12-12T00:02:32.000Z","http_status":200}
 {"at":"2026-12-13T05:15:21.307Z","outcome":"success","action":"insert","record_date":"2026-12-13","value":1325.551385,"source_time":"2026-12-13T00:02:32.000Z","http_status":200}
+{"at":"2026-12-13T14:28:34.332Z","outcome":"success","action":"update","record_date":"2026-12-13","value":1325.551385,"source_time":"2026-12-13T00:02:32.000Z","http_status":200}
